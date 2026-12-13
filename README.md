@@ -90,7 +90,7 @@ npm run preview
 
 ## Publish the site
 
-The included GitHub Actions workflow builds the React/Vite site and publishes `dist/` to GitHub Pages on pushes to `main` and on manual workflow dispatch. In the repository’s **Settings → Pages**, choose **GitHub Actions** as the source if it is not already selected.
+The included GitHub Actions workflow builds the React/Vite site and publishes `dist/` to the `gh-pages` branch on pushes to `main` and on manual workflow dispatch. In **Settings → Pages**, choose **Deploy from a branch**, then select `gh-pages` and `/ (root)`.
 
 The public gallery is: **https://sarang-cmd.github.io/sarang.bg/**
 
