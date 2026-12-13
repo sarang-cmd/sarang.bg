@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import Lenis from 'lenis';
 
 const base = import.meta.env.BASE_URL || '/';
 export const asset = (rel) => `${base}${String(rel).replace(/^\//, '')}`;
@@ -51,4 +52,19 @@ export function creditLine(c) {
 
 export function imageAlt(image, version) {
   return `${image.title} — ${version === 'original' ? 'original, unmodified' : 'altered widescreen'} image`;
+}
+
+export function useSmoothScroll() {
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
+    const lenis = new Lenis({
+      autoRaf: true,
+      anchors: true,
+      smoothWheel: true,
+      syncTouch: false,
+      respectReducedMotion: true,
+      duration: 1.05,
+    });
+    return () => lenis.destroy();
+  }, []);
 }

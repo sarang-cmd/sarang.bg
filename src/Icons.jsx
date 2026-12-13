@@ -8,6 +8,7 @@ export default function Icon({ name, size = 18, strokeWidth = 1.8, ...props }) {
     close: <><path d="m6 6 12 12" /><path d="m18 6-12 12" /></>,
     copy: <><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></>,
     check: <path d="m5 12 4 4L19 6" />,
+    plus: <><path d="M12 5v14" /><path d="M5 12h14" /></>,
     download: <><path d="M12 3v12" /><path d="m7 10 5 5 5-5" /><path d="M4 21h16" /></>,
     external: <><path d="M14 3h7v7" /><path d="M10 14 21 3" /><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5" /></>,
     search: <><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 5 5" /></>,
