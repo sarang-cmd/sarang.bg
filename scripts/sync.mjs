@@ -109,7 +109,7 @@ fs.cpSync(p('links'), p('public/links'), { recursive: true });
 const prompts = [
   '# Prompts', '',
   'The image-specific prompts below were transcribed from the supplied ChatGPT prompt excerpt. They were sent to ChatGPT image editing in the order shown; wording and typos are preserved.', '',
-  'The excerpt covers 8 of the 20 images. For the other images, no prompt is invented here. Seven supplied “altered” files are byte-for-byte copies of their originals and are marked as unmodified copies.', '',
+  'The excerpt covers 8 of the 20 images. For the other images, no prompt is invented here. Seven supplied “altered” files are byte-for-byte copies of their originals and are marked as unmodified copies. The two cloned repositories contained no full chat transcript or unused chat-only image files, so only the 20 supplied image pairs are included.', '',
   'To make a widescreen version of any picture, use the [general wallpaper prompt](prompts/general-wallpaper-prompt.md). The earlier, simpler version is in [basic-outpaint-prompt.md](prompts/basic-outpaint-prompt.md).', '',
 ];
 for (const im of out) {

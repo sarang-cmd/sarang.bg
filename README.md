@@ -43,7 +43,7 @@ The gallery has **Copy all** buttons and downloadable copies of both lists. The 
 - [`prompts/basic-outpaint-prompt.md`](prompts/basic-outpaint-prompt.md) is the earlier, simpler outpainting prompt.
 - [`CREDITS.md`](CREDITS.md) links to the original source pages and records photographer/creator and rights notes.
 
-The supplied prompt excerpt covers **8 of the 20 images**. No prompt is invented for the other images. Seven supplied “altered” files are byte-for-byte identical to their originals and are labelled **Unmodified copy** rather than being presented as AI edits.
+The supplied prompt excerpt covers **8 of the 20 images**. No prompt is invented for the other images. Seven supplied “altered” files are byte-for-byte identical to their originals and are labelled **Unmodified copy** rather than being presented as AI edits. Neither cloned repository contained the full chat transcript or the unused chat-only images, so only the 20 supplied image pairs are included.
 
 Source research verified **17 source pages**. The three Unsplash+ entries whose public photo page or contributor still needs confirmation are explicitly marked in `CREDITS.md` and in the gallery; their direct image-file links are retained.
 
