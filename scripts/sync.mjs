@@ -126,7 +126,7 @@ const credits = [
   '# Credits', '',
   'Source links and rights notes for the original, unmodified files. The altered files are edited versions or supplied copies of these sources; the project does not claim ownership of the originals.', '',
   'NASA media is generally not protected by copyright, but NASA does not endorse this project. See the [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/). Unsplash and Unsplash+ items have their own license terms; follow the linked source page and the [Unsplash License](https://unsplash.com/license) or Unsplash+ terms as applicable.', '',
-  '**Source research status:** 17 entries have verified source pages. The 3 entries marked “Source not fully identified” have a direct Unsplash+ file link, but their public photo page or contributor could not be confirmed. Please replace those notes if you have the missing credits.', '',
+  '**Source research status:** all 20 entries have verified source pages.', '',
 ];
 for (const im of out) {
   const c = im.credit;

@@ -4,7 +4,7 @@ Source links and rights notes for the original, unmodified files. The altered fi
 
 NASA media is generally not protected by copyright, but NASA does not endorse this project. See the [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/). Unsplash and Unsplash+ items have their own license terms; follow the linked source page and the [Unsplash License](https://unsplash.com/license) or Unsplash+ terms as applicable.
 
-**Source research status:** 17 entries have verified source pages. The 3 entries marked “Source not fully identified” have a direct Unsplash+ file link, but their public photo page or contributor could not be confirmed. Please replace those notes if you have the missing credits.
+**Source research status:** all 20 entries have verified source pages.
 
 ## Apollo Astronaut on the Lunar Surface
 
@@ -131,10 +131,11 @@ Status: Source found
 File id: `monochrome-cosmic`
 Original filename: `premium_photo-1679095250837-d84edb05c058.avif`
 
-Status: Source not fully identified
-- Rights: Unsplash+ media; contributor and license terms need confirmation.
-- Source: [Direct Unsplash+ image file](https://plus.unsplash.com/premium_photo-1679095250837-d84edb05c058)
-- Note: The filename resolves to an Unsplash+ image, but its public photo page and contributor could not be verified during source research.
+Status: Source found
+- Photographer / creator: Resource Database (Unsplash+)
+- Date: 21 March 2023
+- Rights: Unsplash+ media; review the Unsplash+ license before reuse.
+- Source: [Unsplash+ source image](https://unsplash.com/photos/a-black-and-white-photo-of-two-planets-WsWLIKc1Khg)
 
 ## Moon Phases Forming the Number 50
 
@@ -174,10 +175,11 @@ Status: Source found
 File id: `pastel-shuttle`
 Original filename: `premium_photo-1734407274547-9aed0b5a3acf.png`
 
-Status: Source not fully identified
-- Rights: Unsplash+ media; contributor and license terms need confirmation.
-- Source: [Direct Unsplash+ image file](https://plus.unsplash.com/premium_photo-1734407274547-9aed0b5a3acf)
-- Note: The filename resolves to an Unsplash+ image, but its public photo page and contributor could not be verified during source research.
+Status: Source found
+- Photographer / creator: Planet Volumes (Unsplash+)
+- Date: 17 December 2024
+- Rights: Unsplash+ media; review the Unsplash+ license before reuse.
+- Source: [Unsplash+ source image](https://unsplash.com/photos/a-jet-flying-in-the-sky-with-a-trail-of-smoke-behind-it-uFtUd7lQ_GI)
 
 ## Shuttle Silhouette Above Earth’s Glow
 
@@ -218,10 +220,11 @@ Status: Source found
 File id: `teal-earth`
 Original filename: `premium_photo-1676165850832-b256fb30692e.avif`
 
-Status: Source not fully identified
-- Rights: Unsplash+ media; contributor and license terms need confirmation.
-- Source: [Direct Unsplash+ image file](https://plus.unsplash.com/premium_photo-1676165850832-b256fb30692e)
-- Note: The filename resolves to an Unsplash+ image, but its public photo page and contributor could not be verified during source research.
+Status: Source found
+- Photographer / creator: A. C. (Unsplash+)
+- Date: 13 February 2023
+- Rights: Unsplash+ media; review the Unsplash+ license before reuse.
+- Source: [Unsplash+ source image](https://unsplash.com/photos/a-blue-and-orange-moon-in-the-dark-sky-p4SopC_FE3E)
 
 ## Warped Black Hole and Twin Moons
 

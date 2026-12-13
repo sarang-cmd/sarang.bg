@@ -5,6 +5,8 @@ import Icon from './Icons.jsx';
 import SelectionPanel from './SelectionPanel.jsx';
 import PromptWizard from './PromptWizard.jsx';
 import CreditsPage from './CreditsPage.jsx';
+import CustomScrollbar from './CustomScrollbar.jsx';
+import LoginPage from './LoginPage.jsx';
 import { asset, creditLine, imageAlt, useCopy, useHashId, useSmoothScroll } from './util.js';
 import generalPrompt from '../prompts/general-wallpaper-prompt.md?raw';
 import basicPrompt from '../prompts/basic-outpaint-prompt.md?raw';
@@ -90,8 +92,9 @@ export default function App() {
   }, [mode, category, query]);
   const selectedImages = useMemo(() => images.filter((image) => selectedIds.has(image.id)), [selectedIds]);
   const isCredits = hashId === 'credits';
+  const isLogin = hashId === 'login';
   const openIndex = images.findIndex((image) => image.id === hashId);
-  const open = !isCredits && openIndex >= 0 ? images[openIndex] : null;
+  const open = !isCredits && !isLogin && openIndex >= 0 ? images[openIndex] : null;
   useEffect(() => setVariant('altered'), [hashId]);
 
   const alteredUrls = images.map((image) => image.altered.raw).join('\n');
@@ -107,9 +110,10 @@ export default function App() {
 
   return (
     <>
-      <nav className="site-nav" aria-label="Main navigation"><a className="brand" href="#top" aria-label="sarang.bg home"><span className="brand-mark" />sarang<span className="brand-dot">.</span>bg</a><div className="nav-links"><a href="#gallery">Gallery</a><a href="#links">URL lists</a><a href="#prompt">Prompt</a><a href="#credits">Credits</a></div><a className="nav-repo" href={repoUrl} target="_blank" rel="noreferrer">GitHub <Icon name="arrowUpRight" size={15} /></a></nav>
+      <nav className="site-nav" aria-label="Main navigation"><a className="brand" href="#top" aria-label="sarang.bg home"><span className="brand-mark" />sarang<span className="brand-dot">.</span>bg</a><div className="nav-links"><a href="#gallery">Gallery</a><a href="#links">URL lists</a><a href="#prompt">Prompt</a><a href="#credits">Credits</a><a href="#login">Login</a></div><a className="nav-repo" href={repoUrl} target="_blank" rel="noreferrer">GitHub <Icon name="arrowUpRight" size={15} /></a></nav>
+      <CustomScrollbar />
       <div id="top" />
-      {!isCredits && <>
+      {!isCredits && !isLogin && <>
         <Hero image={images[0]} onOpen={openHash} />
         <main>
           <section className="gallery section" id="gallery" aria-labelledby="gallery-title">
@@ -124,6 +128,7 @@ export default function App() {
         </main>
       </>}
       {isCredits && <CreditsPage images={images} repoUrl={repoUrl} />}
+      {isLogin && <LoginPage />}
       <footer className="site-footer"><div><a className="brand" href="#top"><span className="brand-mark" />sarang<span className="brand-dot">.</span>bg</a><p>Original images retain their source rights. Altered versions were made in an image editor. NASA does not endorse this project.</p></div><div className="footer-links"><a href="#credits">Credits <Icon name="arrowUpRight" size={14} /></a><a href={repoUrl} target="_blank" rel="noreferrer">Repository <Icon name="arrowUpRight" size={14} /></a></div></footer>
       {open && <Lightbox image={open} index={openIndex} total={images.length} variant={variant} setVariant={setVariant} onClose={closeHash} onPrev={() => step(-1)} onNext={() => step(1)} onGeneral={goGeneral} />}
     </>

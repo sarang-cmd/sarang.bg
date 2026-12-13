@@ -6,4 +6,7 @@ public/thumbs
 public/links
 public/prompts
 src/data/images.generated.json
+.env
+.env.local
+.env.*.local
 GitHub Universal Push.bat
