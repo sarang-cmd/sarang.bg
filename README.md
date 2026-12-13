@@ -25,7 +25,9 @@ The grid is only a quick preview. **Open the [GitHub Pages gallery](https://sara
 - **Altered only** shows the widescreen collection; **Originals only** shows the unmodified source images.
 - Click a card’s **Compare** button or open its details to flip between the original and altered version.
 - Every detail panel contains the available ChatGPT prompts, source credits, direct GitHub image URLs, and a download link.
-- The gallery also has a searchable index, keyboard navigation, and copyable URL lists.
+- Select any number of images to copy only their links, download a source ZIP, or convert them locally to PNG, JPEG, or WebP and download a separate ZIP.
+- The gallery also has a searchable index, keyboard navigation, smooth scrolling, and copyable URL lists.
+- The [dedicated Credits page](https://sarang-cmd.github.io/sarang.bg/#credits) lists every source and rights note.
 
 ## Use them as your background
 
@@ -41,6 +43,7 @@ The gallery has **Copy all** buttons and downloadable copies of both lists. The 
 - [`PROMPTS.md`](PROMPTS.md) contains the image-specific prompt excerpt, in order and verbatim, plus the file-mapping notes.
 - [`prompts/general-wallpaper-prompt.md`](prompts/general-wallpaper-prompt.md) is the reusable prompt for turning any image into a desktop background.
 - [`prompts/basic-outpaint-prompt.md`](prompts/basic-outpaint-prompt.md) is the earlier, simpler outpainting prompt.
+- The website’s prompt wizard starts with a full disclosure, asks where the image will be used, recommends a prompt, and offers multiple variations plus a direct prompt library.
 - [`CREDITS.md`](CREDITS.md) links to the original source pages and records photographer/creator and rights notes.
 
 The supplied prompt excerpt covers **8 of the 20 images**. No prompt is invented for the other images. Seven supplied “altered” files are byte-for-byte identical to their originals and are labelled **Unmodified copy** rather than being presented as AI edits. Neither cloned repository contained the full chat transcript or the unused chat-only images, so only the 20 supplied image pairs are included.
@@ -62,6 +65,12 @@ Source research verified **17 source pages**. The three Unsplash+ entries whose 
 | `.github/workflows/deploy.yml` | GitHub Pages build and deployment |
 
 The original filenames are preserved in `data/images.json`, `PROMPTS.md`, and `CREDITS.md` for traceability.
+
+## Build your own with BG-creator
+
+[BG-creator](https://github.com/sarang-cmd/BG-creator) is a separate, standalone website builder for people who want to use **their own images** instead of this collection. Add local files, image URLs, or both; answer the prompt quiz; optionally generate a prompt with a Groq API key; then download a new repository ZIP.
+
+The generated project includes a gallery, source/credit fields, prompt documentation, conversion/download tools, a hosting guide, and separate publisher scripts. The scripts can ask for a repository name and GitHub PAT, create the repository, commit and push the files, and enable GitHub Pages. Tokens are never included in the generated ZIP.
 
 ## Run locally
 
