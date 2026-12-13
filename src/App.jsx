@@ -28,9 +28,9 @@ function Hero({ image, onOpen }) {
       <div className="hero-copy">
         <p className="eyebrow"><span className="eyebrow-dot" /> The wallpaper archive / 001</p>
         <h1 id="hero-title">Room for<br /><em>the cosmos.</em></h1>
-        <p className="hero-lede">A collection of space photographs and digital artworks, given a little more sky. Explore the original frames and their AI-expanded widescreen counterparts.</p>
+        <p className="hero-lede">A collection of space photographs and digital artworks, given a little more sky. Explore the original frames and their expanded widescreen counterparts.</p>
         <div className="hero-actions"><a className="button button-primary" href="#gallery">Explore the collection <Icon name="arrowDown" size={16} /></a><a className="button button-text" href="#prompt">Make your own <Icon name="arrowUpRight" size={16} /></a></div>
-        <div className="hero-stats" aria-label="Collection statistics"><div><strong>{images.length}</strong><span>images</span></div><div><strong>{images.filter((item) => !item.identical).length}</strong><span>AI-expanded</span></div><div><strong>{images.filter((item) => item.original).length}</strong><span>originals included</span></div></div>
+        <div className="hero-stats" aria-label="Collection statistics"><div><strong>{images.length}</strong><span>images</span></div><div><strong>{images.filter((item) => !item.identical).length}</strong><span>expanded</span></div><div><strong>{images.filter((item) => item.original).length}</strong><span>originals included</span></div></div>
       </div>
       <div className="hero-visual">
         <div className="hero-visual-top"><span>Featured frame</span><span className="mono">01 / {String(images.length).padStart(2, '0')}</span></div>
@@ -124,7 +124,7 @@ export default function App() {
         </main>
       </>}
       {isCredits && <CreditsPage images={images} repoUrl={repoUrl} />}
-      <footer className="site-footer"><div><a className="brand" href="#top"><span className="brand-mark" />sarang<span className="brand-dot">.</span>bg</a><p>Original images retain their source rights. Altered versions were made with ChatGPT image editing. NASA does not endorse this project.</p></div><div className="footer-links"><a href="#credits">Credits <Icon name="arrowUpRight" size={14} /></a><a href={repoUrl} target="_blank" rel="noreferrer">Repository <Icon name="arrowUpRight" size={14} /></a></div></footer>
+      <footer className="site-footer"><div><a className="brand" href="#top"><span className="brand-mark" />sarang<span className="brand-dot">.</span>bg</a><p>Original images retain their source rights. Altered versions were made in an image editor. NASA does not endorse this project.</p></div><div className="footer-links"><a href="#credits">Credits <Icon name="arrowUpRight" size={14} /></a><a href={repoUrl} target="_blank" rel="noreferrer">Repository <Icon name="arrowUpRight" size={14} /></a></div></footer>
       {open && <Lightbox image={open} index={openIndex} total={images.length} variant={variant} setVariant={setVariant} onClose={closeHash} onPrev={() => step(-1)} onNext={() => step(1)} onGeneral={goGeneral} />}
     </>
   );
