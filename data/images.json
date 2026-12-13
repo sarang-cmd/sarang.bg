@@ -1,0 +1,427 @@
+{
+  "repo": { "owner": "sarang-cmd", "name": "sarang.bg", "branch": "main" },
+  "images": [
+    {
+      "id": "aldrin-moonwalk",
+      "title": "Apollo Astronaut on the Lunar Surface",
+      "shortTitle": "Aldrin on the Moon",
+      "category": "Apollo",
+      "subject": "Buzz Aldrin walks on the lunar surface during Apollo 11, with Neil Armstrong and the lunar module reflected in his visor.",
+      "originalFilename": "history-in-hd-e5eDHbmHprg-unsplash.jpg",
+      "alteredFilename": "Apollo Astronaut on the Lunar Surface.png",
+      "credit": {
+        "status": "found",
+        "author": "Neil Armstrong",
+        "org": "NASA",
+        "uploader": "History in HD",
+        "catalogId": "AS11-40-5903",
+        "date": "20 July 1969",
+        "license": "NASA media; hosted on Unsplash under the Unsplash License. Do not imply NASA endorsement.",
+        "sources": [
+          { "label": "Unsplash source photo", "url": "https://unsplash.com/photos/e5eDHbmHprg" },
+          { "label": "NASA NSSDC image catalog", "url": "https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/a11_h_40_5903.html" },
+          { "label": "NASA image page", "url": "https://www.nasa.gov/image-detail/337294main-pg62-as11-40-5903-full/" }
+        ],
+        "note": "The original in this repository is a crop of the full NASA frame."
+      },
+      "prompts": ["Expand this image to 16:9, keep this in the middle"]
+    },
+    {
+      "id": "apollo-bootprint",
+      "title": "Apollo Bootprint in Lunar Dust",
+      "shortTitle": "Bootprint in Lunar Dust",
+      "category": "Apollo",
+      "subject": "A single bootprint pressed into the textured lunar regolith.",
+      "originalFilename": "nasa-hpt0AJPZ0Aw-unsplash.jpg",
+      "alteredFilename": "Apollo Bootprint in Lunar Dust.png",
+      "credit": {
+        "status": "found",
+        "author": "NASA",
+        "org": "NASA",
+        "license": "NASA media; hosted on Unsplash under the Unsplash License. Do not imply NASA endorsement.",
+        "sources": [
+          { "label": "Unsplash source photo", "url": "https://unsplash.com/photos/hpt0AJPZ0Aw" }
+        ],
+        "note": "The Unsplash caption reads ‘For all mankind’; no individual photographer or frame number is asserted here."
+      },
+      "prompts": [],
+      "promptNote": "No image-specific prompt was present in the supplied transcript excerpt."
+    },
+    {
+      "id": "mccandless-mmu",
+      "title": "Astronaut Above Earth’s Curved Horizon",
+      "shortTitle": "Untethered",
+      "category": "Orbit",
+      "subject": "Bruce McCandless floats above Earth during the first untethered spacewalk, using the Manned Maneuvering Unit.",
+      "originalFilename": "nasa-Yj1M5riCKk4-unsplash.jpg",
+      "alteredFilename": "Astronaut Above Earth’s Curved Horizon.png",
+      "credit": {
+        "status": "found",
+        "author": "Robert L. Gibson",
+        "org": "NASA",
+        "catalogId": "STS-41-B",
+        "date": "7 February 1984",
+        "license": "NASA media; hosted on Unsplash under the Unsplash License. Do not imply NASA endorsement.",
+        "sources": [
+          { "label": "Unsplash source photo", "url": "https://unsplash.com/photos/Yj1M5riCKk4" },
+          { "label": "NASA image article", "url": "https://www.nasa.gov/image-article/astronaut-bruce-mccandless-first-ever-untethered-spacewalk" },
+          { "label": "NASA STS-41B photo story", "url": "https://www.nasa.gov/history/photos-from-sts-41b/" }
+        ],
+        "note": "NASA credits the photograph to Hoot Gibson; the exact frame number is not confirmed."
+      },
+      "prompts": ["Now with this one"]
+    },
+    {
+      "id": "lunar-rover",
+      "title": "Astronaut Rover Across the Lunar Plain",
+      "shortTitle": "Apollo 17 Lunar Rover",
+      "category": "Apollo",
+      "subject": "Apollo 17 astronaut Gene Cernan with the lunar rover on the Moon in 1972.",
+      "originalFilename": "nasa-Ed2AELHKYBw-unsplash.jpg",
+      "alteredFilename": "Astronaut Rover Across the Lunar Plain.png",
+      "credit": {
+        "status": "found",
+        "author": "NASA",
+        "org": "NASA",
+        "date": "1972",
+        "license": "NASA media; hosted on Unsplash under the Unsplash License. Do not imply NASA endorsement.",
+        "sources": [
+          { "label": "Unsplash source photo", "url": "https://unsplash.com/photos/Ed2AELHKYBw" }
+        ]
+      },
+      "prompts": [],
+      "promptNote": "No image-specific prompt was present in the supplied transcript excerpt."
+    },
+    {
+      "id": "cinematic-shuttle",
+      "title": "Cinematic Shuttle Launch at Sunset",
+      "shortTitle": "Shuttle Ascent at Dusk",
+      "category": "Launch",
+      "subject": "A rocket-powered aircraft climbs through a pink and blue sunset sky, leaving a bright exhaust trail.",
+      "originalFilename": "premium_photo-1734407274561-7d8e477cc5a6 (1).avif",
+      "alteredFilename": "Cinematic Shuttle Launch at Sunset.png",
+      "credit": {
+        "status": "found",
+        "author": "Planet Volumes",
+        "org": "Unsplash+",
+        "license": "Unsplash+ media; review the Unsplash+ license before reuse.",
+        "sources": [
+          { "label": "Unsplash+ source image", "url": "https://unsplash.com/photos/a-jet-flying-through-the-air-with-a-rocket-coming-out-of-it-LjWE-sCBo0w" }
+        ]
+      },
+      "prompts": ["same with this", "move it moe to the right side of the picture"]
+    },
+    {
+      "id": "city-lights",
+      "title": "City Lights Across Earth at Night",
+      "shortTitle": "Earth at Night",
+      "category": "Orbit",
+      "subject": "City lights shimmer across the night side of Earth beneath the thin curve of the atmosphere.",
+      "originalFilename": "nasa-Q1p7bh3SHj8-unsplash.jpg",
+      "alteredFilename": "City Lights Across Earth at Night.jpg",
+      "credit": {
+        "status": "found",
+        "author": "NASA",
+        "org": "NASA",
+        "license": "NASA media; hosted on Unsplash under the Unsplash License. Do not imply NASA endorsement.",
+        "sources": [
+          { "label": "Unsplash source photo", "url": "https://unsplash.com/photos/Q1p7bh3SHj8" }
+        ]
+      },
+      "prompts": [],
+      "promptNote": "The supplied altered file is byte-for-byte identical to the original; no separate edit prompt is recorded."
+    },
+    {
+      "id": "earthrise",
+      "title": "Classic Earthrise Over the Moon",
+      "shortTitle": "Earthrise",
+      "category": "Apollo",
+      "subject": "Earth rises above the lunar horizon as seen by the Apollo 8 astronauts on 24 December 1968.",
+      "originalFilename": "nasa-xFO2Xt33xgI-unsplash.jpg",
+      "alteredFilename": "Classic Earthrise Over the Moon.png",
+      "credit": {
+        "status": "found",
+        "author": "Bill Anders",
+        "org": "NASA",
+        "catalogId": "AS08-14-2383",
+        "date": "24 December 1968",
+        "license": "NASA media; hosted on Unsplash under the Unsplash License. Do not imply NASA endorsement.",
+        "sources": [
+          { "label": "Unsplash source photo", "url": "https://unsplash.com/photos/xFO2Xt33xgI" },
+          { "label": "NASA image page", "url": "https://www.nasa.gov/image-detail/as08-14-2383orig/" },
+          { "label": "NASA Scientific Visualization Studio", "url": "https://svs.gsfc.nasa.gov/cgi-bin/details.cgi?aid=4593" }
+        ]
+      },
+      "prompts": ["this too, 16:9 only"]
+    },
+    {
+      "id": "cupola",
+      "title": "Earth Through the Cupola Window",
+      "shortTitle": "Through the Cupola",
+      "category": "Orbit",
+      "subject": "Earth is framed by the windows of the International Space Station’s cupola.",
+      "originalFilename": "nasa-CpHNKNRwXps-unsplash.jpg",
+      "alteredFilename": "Earth Through the Cupola Window.jpg",
+      "credit": {
+        "status": "found",
+        "author": "NASA",
+        "org": "NASA",
+        "license": "NASA media; hosted on Unsplash under the Unsplash License. Do not imply NASA endorsement.",
+        "sources": [
+          { "label": "Unsplash source photo", "url": "https://unsplash.com/photos/CpHNKNRwXps" }
+        ]
+      },
+      "prompts": [],
+      "promptNote": "The supplied altered file is byte-for-byte identical to the original; no separate edit prompt is recorded."
+    },
+    {
+      "id": "lunar-module",
+      "title": "Lunar Module Against the Black Void",
+      "shortTitle": "Lunar Module",
+      "category": "Apollo",
+      "subject": "An Apollo lunar module photographed at the Kennedy Space Center against a dark background.",
+      "originalFilename": "brian-mcgowan-5_Z3YVosrCw-unsplash.jpg",
+      "alteredFilename": "Lunar Module Against the Black Void.jpg",
+      "credit": {
+        "status": "found",
+        "author": "Brian McGowan",
+        "org": "Unsplash",
+        "date": "16 February 2020",
+        "license": "Free to use under the Unsplash License.",
+        "sources": [
+          { "label": "Unsplash source photo", "url": "https://unsplash.com/photos/5_Z3YVosrCw" }
+        ],
+        "note": "The source describes this as an Apollo Lunar Module at Kennedy Space Center, not an on-surface NASA frame."
+      },
+      "prompts": [],
+      "promptNote": "The supplied altered file is byte-for-byte identical to the original; no separate edit prompt is recorded."
+    },
+    {
+      "id": "milky-way",
+      "title": "Milky Way in Violet and Blue",
+      "shortTitle": "Violet & Blue Milky Way",
+      "category": "Deep space",
+      "subject": "A colorful view of the Milky Way in blue and violet, photographed by Jeremy Thomas.",
+      "originalFilename": "jeremy-thomas-E0AHdsENmDg-unsplash.jpg",
+      "alteredFilename": "Milky Way in Violet and Blue.jpg",
+      "credit": {
+        "status": "found",
+        "author": "Jeremy Thomas",
+        "org": "Unsplash",
+        "date": "1 June 2016",
+        "license": "Free to use under the Unsplash License.",
+        "sources": [
+          { "label": "Unsplash source photo", "url": "https://unsplash.com/photos/E0AHdsENmDg" }
+        ]
+      },
+      "prompts": [],
+      "promptNote": "The supplied altered file is byte-for-byte identical to the original; no separate edit prompt is recorded."
+    },
+    {
+      "id": "monochrome-cosmic",
+      "title": "Monochrome Cosmic Landscape",
+      "shortTitle": "Two Worlds",
+      "category": "Deep space",
+      "subject": "A monochrome digital composition of a planet in front of a larger cratered world, with a small moon above.",
+      "originalFilename": "premium_photo-1679095250837-d84edb05c058.avif",
+      "alteredFilename": "Monochrome Cosmic Landscape.png",
+      "credit": {
+        "status": "unknown",
+        "license": "Unsplash+ media; contributor and license terms need confirmation.",
+        "sources": [
+          { "label": "Direct Unsplash+ image file", "url": "https://plus.unsplash.com/premium_photo-1679095250837-d84edb05c058" }
+        ],
+        "note": "The filename resolves to an Unsplash+ image, but its public photo page and contributor could not be verified during source research."
+      },
+      "prompts": ["now this"]
+    },
+    {
+      "id": "moon-phases",
+      "title": "Moon Phases Forming the Number 50",
+      "shortTitle": "50 Years of Apollo",
+      "category": "Deep space",
+      "subject": "Moon phases arranged as the number 50, marking 50 years since the Apollo 11 journey.",
+      "originalFilename": "zoltan-tasi-50WXpvPyO7g-unsplash.jpg",
+      "alteredFilename": "Moon Phases Forming the Number 50.jpg",
+      "credit": {
+        "status": "found",
+        "author": "Zoltan Tasi",
+        "org": "Unsplash",
+        "date": "18 July 2019",
+        "license": "Free to use under the Unsplash License.",
+        "sources": [
+          { "label": "Unsplash source photo", "url": "https://unsplash.com/photos/50WXpvPyO7g" }
+        ]
+      },
+      "prompts": [],
+      "promptNote": "The supplied altered file is byte-for-byte identical to the original; no separate edit prompt is recorded."
+    },
+    {
+      "id": "rocket-ascent",
+      "title": "Rocket Ascending Through Fiery Clouds",
+      "shortTitle": "Saturn V Ascent",
+      "category": "Launch",
+      "subject": "The five F-1 engines of a Saturn V first stage leave a gigantic trail of flame above Kennedy Space Center.",
+      "originalFilename": "nasa-coEJ3MW8jV8-unsplash.jpg",
+      "alteredFilename": "Rocket Ascending Through Fiery Clouds.png",
+      "credit": {
+        "status": "found",
+        "author": "NASA",
+        "org": "NASA",
+        "license": "NASA media; hosted on Unsplash under the Unsplash License. Do not imply NASA endorsement.",
+        "sources": [
+          { "label": "Unsplash source photo", "url": "https://unsplash.com/photos/coEJ3MW8jV8" }
+        ],
+        "note": "The source caption identifies a Saturn V launch; no unverified Apollo mission or frame number is assigned."
+      },
+      "prompts": ["same for this one"]
+    },
+    {
+      "id": "rocket-launch-arc",
+      "title": "Rocket Launch Arc Over a Twilight Sea",
+      "shortTitle": "Rocket Launch Arc",
+      "category": "Launch",
+      "subject": "A long-exposure SpaceX rocket launch draws a luminous arc over the coast at dusk.",
+      "originalFilename": "spacex--p-KCm6xB9I-unsplash.jpg",
+      "alteredFilename": "Rocket Launch Arc Over a Twilight Sea.jpg",
+      "credit": {
+        "status": "found",
+        "author": "SpaceX",
+        "org": "Unsplash",
+        "date": "7 March 2016",
+        "license": "Free to use under the Unsplash License.",
+        "sources": [
+          { "label": "Unsplash source photo", "url": "https://unsplash.com/photos/-p-KCm6xB9I" }
+        ]
+      },
+      "prompts": [],
+      "promptNote": "The supplied altered file is byte-for-byte identical to the original; no separate edit prompt is recorded."
+    },
+    {
+      "id": "pastel-shuttle",
+      "title": "Shuttle Ascending Through Pastel Skies",
+      "shortTitle": "Pastel Shuttle",
+      "category": "Launch",
+      "subject": "A small shuttle-like craft crosses a soft pastel sky, trailing a bright plume.",
+      "originalFilename": "premium_photo-1734407274547-9aed0b5a3acf.png",
+      "alteredFilename": "Shuttle Ascending Through Pastel Skies.png",
+      "credit": {
+        "status": "unknown",
+        "license": "Unsplash+ media; contributor and license terms need confirmation.",
+        "sources": [
+          { "label": "Direct Unsplash+ image file", "url": "https://plus.unsplash.com/premium_photo-1734407274547-9aed0b5a3acf" }
+        ],
+        "note": "The filename resolves to an Unsplash+ image, but its public photo page and contributor could not be verified during source research."
+      },
+      "prompts": [],
+      "promptNote": "No image-specific prompt was present in the supplied transcript excerpt."
+    },
+    {
+      "id": "shuttle-silhouette",
+      "title": "Shuttle Silhouette Above Earth’s Glow",
+      "shortTitle": "Endeavour Silhouette",
+      "category": "Orbit",
+      "subject": "Space shuttle Endeavour appears as a dark silhouette against the orange, white and blue layers of Earth’s atmosphere.",
+      "originalFilename": "nasa-7Cz6bWjdlDs-unsplash.jpg",
+      "alteredFilename": "Shuttle Silhouette Above Earth’s Glow.png",
+      "credit": {
+        "status": "found",
+        "author": "Expedition 22 crew member",
+        "org": "NASA",
+        "catalogId": "ISS022-E-062672",
+        "date": "9 February 2010",
+        "license": "NASA media; hosted on Unsplash under the Unsplash License. Do not imply NASA endorsement.",
+        "sources": [
+          { "label": "Unsplash source photo", "url": "https://unsplash.com/photos/7Cz6bWjdlDs" },
+          { "label": "NASA image article", "url": "https://www.nasa.gov/image-article/shuttle-silhouette-2/" },
+          { "label": "Astronomy Picture of the Day", "url": "https://apod.nasa.gov/apod/ap100216.html" }
+        ]
+      },
+      "prompts": [
+        "can you move the subject more to the right, so it fits better here, (see screenshot)",
+        "move him more up as well, on the level marked",
+        "why are there two now",
+        "can you create one with just ONE"
+      ],
+      "promptNote": "The first expansion prompt is not in the supplied transcript excerpt. These four follow-ups positioned the shuttle and removed a duplicate."
+    },
+    {
+      "id": "sunset-shuttle",
+      "title": "Sunset Shuttle Launch in a Pastel Sky",
+      "shortTitle": "Shuttle on the Pad",
+      "category": "Launch",
+      "subject": "A space shuttle lifts off from its launch tower against a quiet pastel sky.",
+      "originalFilename": "premium_photo-1734407274579-73bf17c0c06d.avif",
+      "alteredFilename": "Sunset Shuttle Launch in a Pastel Sky.png",
+      "credit": {
+        "status": "found",
+        "author": "Planet Volumes",
+        "org": "Unsplash+",
+        "license": "Unsplash+ media; review the Unsplash+ license before reuse.",
+        "sources": [
+          { "label": "Unsplash+ source image", "url": "https://unsplash.com/photos/a-space-shuttle-taking-off-from-the-launch-pad-WfzNKkUdxYg" }
+        ]
+      },
+      "prompts": ["now this"]
+    },
+    {
+      "id": "swirling-earth",
+      "title": "Swirling Earth Clouds Beside a Space Station",
+      "shortTitle": "Ocean Clouds from Orbit",
+      "category": "Orbit",
+      "subject": "Ocean clouds curl across Earth beside part of the International Space Station.",
+      "originalFilename": "nasa-yZygONrUBe8-unsplash.jpg",
+      "alteredFilename": "Swirling Earth Clouds Beside a Space Station.jpg",
+      "credit": {
+        "status": "found",
+        "author": "NASA",
+        "org": "NASA",
+        "license": "NASA media; hosted on Unsplash under the Unsplash License. Do not imply NASA endorsement.",
+        "sources": [
+          { "label": "Unsplash source photo", "url": "https://unsplash.com/photos/yZygONrUBe8" }
+        ]
+      },
+      "prompts": [],
+      "promptNote": "The supplied altered file is byte-for-byte identical to the original; no separate edit prompt is recorded."
+    },
+    {
+      "id": "teal-earth",
+      "title": "Teal and Amber Earth in Void",
+      "shortTitle": "Teal & Amber Earth",
+      "category": "Deep space",
+      "subject": "A crescent Earth glows in teal and amber against a nearly black field.",
+      "originalFilename": "premium_photo-1676165850832-b256fb30692e.avif",
+      "alteredFilename": "Teal and Amber Earth in Void.png",
+      "credit": {
+        "status": "unknown",
+        "license": "Unsplash+ media; contributor and license terms need confirmation.",
+        "sources": [
+          { "label": "Direct Unsplash+ image file", "url": "https://plus.unsplash.com/premium_photo-1676165850832-b256fb30692e" }
+        ],
+        "note": "The filename resolves to an Unsplash+ image, but its public photo page and contributor could not be verified during source research."
+      },
+      "prompts": [],
+      "promptNote": "No image-specific prompt was present in the supplied transcript excerpt."
+    },
+    {
+      "id": "black-hole",
+      "title": "Warped Black Hole and Twin Moons",
+      "shortTitle": "Black Hole & Twin Moons",
+      "category": "Deep space",
+      "subject": "An artist’s impression of a black hole with a glowing accretion disk and two small moons.",
+      "originalFilename": "premium_photo-1690571200236-0f9098fc6ca9.png",
+      "alteredFilename": "Warped Black Hole and Twin Moons.png",
+      "credit": {
+        "status": "found",
+        "author": "Alexander Mils",
+        "org": "Unsplash+",
+        "license": "Unsplash+ media; review the Unsplash+ license before reuse.",
+        "sources": [
+          { "label": "Unsplash+ source image", "url": "https://unsplash.com/photos/an-artists-impression-of-a-black-hole-in-space-IHVCVi6zt9g" }
+        ]
+      },
+      "prompts": [],
+      "promptNote": "No image-specific prompt was present in the supplied transcript excerpt."
+    }
+  ]
+}

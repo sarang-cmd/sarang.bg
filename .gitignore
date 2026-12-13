@@ -1,1 +1,9 @@
+node_modules
+dist
+public/originals
+public/altered
+public/thumbs
+public/links
+public/prompts
+src/data/images.generated.json
 GitHub Universal Push.bat
