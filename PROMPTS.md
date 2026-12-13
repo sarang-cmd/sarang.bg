@@ -1,6 +1,6 @@
 # Prompts
 
-The image-specific prompts below were transcribed from the supplied ChatGPT prompt excerpt. They were sent to ChatGPT image editing in the order shown; wording and typos are preserved.
+The image-specific prompts below were transcribed from the supplied prompt excerpt. They were sent to an image editor in the order shown; wording and typos are preserved.
 
 The excerpt covers 8 of the 20 images. For the other images, no prompt is invented here. Seven supplied “altered” files are byte-for-byte copies of their originals and are marked as unmodified copies. The two cloned repositories contained no full chat transcript or unused chat-only image files, so only the 20 supplied image pairs are included.
 

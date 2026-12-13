@@ -51,7 +51,7 @@ export function creditLine(c) {
 }
 
 export function imageAlt(image, version) {
-  return `${image.title} — ${version === 'original' ? 'original, unmodified' : 'altered widescreen'} image`;
+  return `${image.title} - ${version === 'original' ? 'original, unmodified' : 'altered widescreen'} image`;
 }
 
 export function useSmoothScroll() {

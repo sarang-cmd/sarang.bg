@@ -77,7 +77,7 @@ for (const im of images) {
     original: o,
     altered: a,
     identical,
-    editLabel: identical ? 'Unmodified copy' : 'AI-expanded',
+    editLabel: identical ? 'Unmodified copy' : 'Expanded',
     promptStatus: im.prompts?.length ? 'recorded' : identical ? 'unmodified' : 'not-recorded',
   });
 }
@@ -108,7 +108,7 @@ fs.cpSync(p('links'), p('public/links'), { recursive: true });
 
 const prompts = [
   '# Prompts', '',
-  'The image-specific prompts below were transcribed from the supplied ChatGPT prompt excerpt. They were sent to ChatGPT image editing in the order shown; wording and typos are preserved.', '',
+  'The image-specific prompts below were transcribed from the supplied prompt excerpt. They were sent to an image editor in the order shown; wording and typos are preserved.', '',
   'The excerpt covers 8 of the 20 images. For the other images, no prompt is invented here. Seven supplied “altered” files are byte-for-byte copies of their originals and are marked as unmodified copies. The two cloned repositories contained no full chat transcript or unused chat-only image files, so only the 20 supplied image pairs are included.', '',
   'To make a widescreen version of any picture, use the [general wallpaper prompt](prompts/general-wallpaper-prompt.md). The earlier, simpler version is in [basic-outpaint-prompt.md](prompts/basic-outpaint-prompt.md).', '',
 ];
@@ -124,7 +124,7 @@ fs.writeFileSync(p('PROMPTS.md'), prompts.join('\n'));
 
 const credits = [
   '# Credits', '',
-  'Source links and rights notes for the original, unmodified files. The altered files are AI edits or supplied copies of these sources; the project does not claim ownership of the originals.', '',
+  'Source links and rights notes for the original, unmodified files. The altered files are edited versions or supplied copies of these sources; the project does not claim ownership of the originals.', '',
   'NASA media is generally not protected by copyright, but NASA does not endorse this project. See the [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/). Unsplash and Unsplash+ items have their own license terms; follow the linked source page and the [Unsplash License](https://unsplash.com/license) or Unsplash+ terms as applicable.', '',
   '**Source research status:** 17 entries have verified source pages. The 3 entries marked “Source not fully identified” have a direct Unsplash+ file link, but their public photo page or contributor could not be confirmed. Please replace those notes if you have the missing credits.', '',
 ];
@@ -160,6 +160,6 @@ if (fs.existsSync(readmePath)) {
   fs.writeFileSync(readmePath, readme);
 }
 
-console.log(`sync: ${out.length} of ${images.length} images ready (${out.filter((i) => !i.identical).length} AI-expanded, ${out.filter((i) => i.identical).length} unmodified copies).`);
+console.log(`sync: ${out.length} of ${images.length} images ready (${out.filter((i) => !i.identical).length} expanded, ${out.filter((i) => i.identical).length} unmodified copies).`);
 missing.forEach((m) => console.log('  note:', m));
 strays.forEach((s) => console.log(`  note: "${s}" is in a folder but not in data/images.json`));

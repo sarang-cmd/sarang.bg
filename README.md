@@ -1,10 +1,10 @@
 # sarang.bg
 
-A curated collection of space photographs and digital artworks, with widescreen versions edited in ChatGPT image editing. The original, unmodified files are included alongside the altered files.
+A curated collection of space photographs and digital artworks, with widescreen versions made in an image editor. The original, unmodified files are included alongside the altered files.
 
 **[Open the full gallery on GitHub Pages →](https://sarang-cmd.github.io/sarang.bg/)** for large images, original/altered comparisons, prompts, credits, and downloads.
 
-**20 images · 13 AI-expanded wallpapers · 7 unmodified copies**
+**20 images · 13 expanded wallpapers · 7 unmodified copies**
 
 ## Preview
 
@@ -24,7 +24,7 @@ The grid is only a quick preview. **Open the [GitHub Pages gallery](https://sara
 
 - **Altered only** shows the widescreen collection; **Originals only** shows the unmodified source images.
 - Click a card’s **Compare** button or open its details to flip between the original and altered version.
-- Every detail panel contains the available ChatGPT prompts, source credits, direct GitHub image URLs, and a download link.
+- Every detail panel contains the available image-editing prompts, source credits, direct GitHub image URLs, and a download link.
 - Select any number of images to copy only their links, download a source ZIP, or convert them locally to PNG, JPEG, or WebP and download a separate ZIP.
 - The gallery also has a searchable index, keyboard navigation, smooth scrolling, and copyable URL lists.
 - The [dedicated Credits page](https://sarang-cmd.github.io/sarang.bg/#credits) lists every source and rights note.
@@ -33,8 +33,8 @@ The grid is only a quick preview. **Open the [GitHub Pages gallery](https://sara
 
 These plain-text lists contain one direct GitHub Raw URL per line. Paste the contents into Bonjourr or another background manager that accepts image URLs, or put them in separate GitHub Gists:
 
-- [`links/altered.txt`](links/altered.txt) — all 20 supplied altered files (13 AI-expanded, 7 unmodified copies)
-- [`links/originals.txt`](links/originals.txt) — the 20 original, unmodified files
+- [`links/altered.txt`](links/altered.txt) - all 20 supplied altered files (13 expanded, 7 unmodified copies)
+- [`links/originals.txt`](links/originals.txt) - the 20 original, unmodified files
 
 The gallery has **Copy all** buttons and downloadable copies of both lists. The URLs use normalized filenames, so they do not break on spaces or special characters.
 
@@ -46,7 +46,7 @@ The gallery has **Copy all** buttons and downloadable copies of both lists. The 
 - The website’s prompt wizard starts with a full disclosure, asks where the image will be used, recommends a prompt, and offers multiple variations plus a direct prompt library.
 - [`CREDITS.md`](CREDITS.md) links to the original source pages and records photographer/creator and rights notes.
 
-The supplied prompt excerpt covers **8 of the 20 images**. No prompt is invented for the other images. Seven supplied “altered” files are byte-for-byte identical to their originals and are labelled **Unmodified copy** rather than being presented as AI edits. Neither cloned repository contained the full chat transcript or the unused chat-only images, so only the 20 supplied image pairs are included.
+The supplied prompt excerpt covers **8 of the 20 images**. No prompt is invented for the other images. Seven supplied “altered” files are byte-for-byte identical to their originals and are labelled **Unmodified copy** rather than being presented as edited files. Neither cloned repository contained the full chat transcript or the unused chat-only images, so only the 20 supplied image pairs are included.
 
 Source research verified **17 source pages**. The three Unsplash+ entries whose public photo page or contributor still needs confirmation are explicitly marked in `CREDITS.md` and in the gallery; their direct image-file links are retained.
 
@@ -56,7 +56,7 @@ Source research verified **17 source pages**. The three Unsplash+ entries whose 
 | --- | --- |
 | `originals/` | Original, unmodified images, named by manifest ID |
 | `altered/` | Supplied altered/widescreen images, named by manifest ID |
-| `thumbs/` | Generated WebP previews used by the README and gallery |
+| `thumbs/` | WebP previews used by the README and gallery |
 | `data/images.json` | Titles, filename mapping, prompts, credits, and source links |
 | `links/` | Gist-ready URL lists for background managers |
 | `prompts/` | Reusable general and basic prompts |
@@ -70,7 +70,7 @@ The original filenames are preserved in `data/images.json`, `PROMPTS.md`, and `C
 
 [BG-creator](https://github.com/sarang-cmd/BG-creator) is a separate, standalone website builder for people who want to use **their own images** instead of this collection. Add local files, image URLs, or both; answer the prompt quiz; optionally generate a prompt with a Groq API key; then download a new repository ZIP.
 
-The generated project includes a gallery, source/credit fields, prompt documentation, conversion/download tools, a hosting guide, and separate publisher scripts. The scripts can ask for a repository name and GitHub PAT, create the repository, commit and push the files, and enable GitHub Pages. Tokens are never included in the generated ZIP.
+The project includes a gallery, source/credit fields, prompt documentation, conversion/download tools, a hosting guide, and separate publisher scripts. The scripts can ask for a repository name and GitHub PAT, create the repository, commit and push the files, and enable GitHub Pages. Tokens are never included in the ZIP.
 
 ## Run locally
 
@@ -88,7 +88,7 @@ npm run build
 npm run preview
 ```
 
-`npm run sync` can be run on its own after changing images or `data/images.json`. It rebuilds the generated files and copies the assets into `public/` for Vite.
+`npm run sync` can be run on its own after changing images or `data/images.json`. It rebuilds the derived files and copies the assets into `public/` for Vite.
 
 ## Add or update an image
 
@@ -105,4 +105,4 @@ The public gallery is: **https://sarang-cmd.github.io/sarang.bg/**
 
 ## License
 
-The website code is released under the [MIT license](LICENSE). The original images retain the rights and license terms documented in [`CREDITS.md`](CREDITS.md). Altered images are AI edits or supplied copies of those sources; no NASA endorsement is implied.
+The website code is released under the [MIT license](LICENSE). The original images retain the rights and license terms documented in [`CREDITS.md`](CREDITS.md). Altered images are edited versions or supplied copies of those sources; no NASA endorsement is implied.
