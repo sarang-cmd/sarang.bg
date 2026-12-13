@@ -1,7 +1,7 @@
 @echo off
 title GitHub Universal Push (sarang-cmd)
 
-:: Check if local repo is stuck on SHA-1 when it needs SHA-256, or not linked yet
+:: Check if this folder is already linked to a valid sarang-cmd repo
 git remote get-url origin 2>nul | findstr /C:"sarang-cmd/" >nul
 if %errorlevel% equ 0 (
     echo [1/4] Existing GitHub connection detected.
@@ -30,6 +30,15 @@ set repo_url=https://%gh_host%/%gh_user%/%repo_name%.git
 
 git remote add origin %repo_url%
 echo Linked to: %repo_url%
+
+echo.
+set /p push_bat="Do you want this .bat script itself to be pushed to GitHub? (y/n): "
+if /i "%push_bat%"=="n" (
+    findstr /x /c:"%~nx0" .gitignore >nul 2>&1 || (
+        echo %~nx0>> .gitignore
+    )
+    echo Added "%~nx0" to .gitignore so it will not be pushed.
+)
 
 echo.
 set /p has_files="Does this GitHub repo already have existing files like a README? (y/n): "
