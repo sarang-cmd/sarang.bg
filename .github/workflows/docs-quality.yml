@@ -1,0 +1,38 @@
+name: Documentation quality
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: docs-quality-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check-and-fix:
+    # Do not push to forks. Their tokens are read-only by default.
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the pull request
+        run: git clone --depth 1 --branch "${{ github.event.pull_request.head.ref }}" "https://github.com/${{ github.repository }}.git" .
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run docs:fix
+      - run: npm run docs:check
+      - name: Commit only actual documentation fixes
+        run: |
+          if git diff --quiet; then
+            echo "No documentation changes needed."
+            exit 0
+          fi
+          git add README.md CREDITS.md CONTRIBUTING.md admin/README.md
+          git -c user.name='sarang-cmd' -c user.email='sar.brawlstars@gmail.com' commit -m "docs: apply quality fixes"
+          AUTH_HEADER=$(printf 'x-access-token:%s' "${{ secrets.GITHUB_TOKEN }}" | base64 | tr -d '\n')
+          git -c "http.extraHeader=Authorization: Basic ${AUTH_HEADER}" push origin "${{ github.event.pull_request.head.ref }}"

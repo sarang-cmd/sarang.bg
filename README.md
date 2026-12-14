@@ -116,6 +116,10 @@ The included GitHub Actions workflow builds the React/Vite site and publishes `d
 
 The public gallery is: **https://sarang-cmd.github.io/sarang.bg/**
 
+## Contributing
+
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) for local checks and the PR documentation workflow. It commits only real fixes, uses the correct author identity, and never creates empty or backdated commits.
+
 ## License
 
 The website code is released under the [MIT license](LICENSE). The original images retain the rights and license terms documented in [`CREDITS.md`](CREDITS.md). Altered images are edited versions or supplied copies of those sources; no NASA endorsement is implied.

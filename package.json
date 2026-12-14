@@ -8,7 +8,9 @@
     "dev": "node scripts/sync.mjs && vite",
     "build": "node scripts/sync.mjs && vite build && node scripts/build-admin.mjs",
     "preview": "vite preview",
-    "setup:neon": "node admin/scripts/setup-neon.mjs"
+    "setup:neon": "node admin/scripts/setup-neon.mjs",
+    "docs:check": "node scripts/docs-quality.mjs --check",
+    "docs:fix": "node scripts/docs-quality.mjs"
   },
   "dependencies": {
     "@neon/neon-js": "^0.10.2",
