@@ -226,12 +226,14 @@
       "originalFilename": "premium_photo-1679095250837-d84edb05c058.avif",
       "alteredFilename": "Monochrome Cosmic Landscape.png",
       "credit": {
-        "status": "unknown",
-        "license": "Unsplash+ media; contributor and license terms need confirmation.",
+        "status": "found",
+        "author": "Resource Database",
+        "org": "Unsplash+",
+        "date": "21 March 2023",
+        "license": "Unsplash+ media; review the Unsplash+ license before reuse.",
         "sources": [
-          { "label": "Direct Unsplash+ image file", "url": "https://plus.unsplash.com/premium_photo-1679095250837-d84edb05c058" }
-        ],
-        "note": "The filename resolves to an Unsplash+ image, but its public photo page and contributor could not be verified during source research."
+          { "label": "Unsplash+ source image", "url": "https://unsplash.com/photos/a-black-and-white-photo-of-two-planets-WsWLIKc1Khg" }
+        ]
       },
       "prompts": ["now this"]
     },
@@ -306,12 +308,14 @@
       "originalFilename": "premium_photo-1734407274547-9aed0b5a3acf.png",
       "alteredFilename": "Shuttle Ascending Through Pastel Skies.png",
       "credit": {
-        "status": "unknown",
-        "license": "Unsplash+ media; contributor and license terms need confirmation.",
+        "status": "found",
+        "author": "Planet Volumes",
+        "org": "Unsplash+",
+        "date": "17 December 2024",
+        "license": "Unsplash+ media; review the Unsplash+ license before reuse.",
         "sources": [
-          { "label": "Direct Unsplash+ image file", "url": "https://plus.unsplash.com/premium_photo-1734407274547-9aed0b5a3acf" }
-        ],
-        "note": "The filename resolves to an Unsplash+ image, but its public photo page and contributor could not be verified during source research."
+          { "label": "Unsplash+ source image", "url": "https://unsplash.com/photos/a-jet-flying-in-the-sky-with-a-trail-of-smoke-behind-it-uFtUd7lQ_GI" }
+        ]
       },
       "prompts": [],
       "promptNote": "No image-specific prompt was present in the supplied transcript excerpt."
@@ -393,12 +397,14 @@
       "originalFilename": "premium_photo-1676165850832-b256fb30692e.avif",
       "alteredFilename": "Teal and Amber Earth in Void.png",
       "credit": {
-        "status": "unknown",
-        "license": "Unsplash+ media; contributor and license terms need confirmation.",
+        "status": "found",
+        "author": "A. C.",
+        "org": "Unsplash+",
+        "date": "13 February 2023",
+        "license": "Unsplash+ media; review the Unsplash+ license before reuse.",
         "sources": [
-          { "label": "Direct Unsplash+ image file", "url": "https://plus.unsplash.com/premium_photo-1676165850832-b256fb30692e" }
-        ],
-        "note": "The filename resolves to an Unsplash+ image, but its public photo page and contributor could not be verified during source research."
+          { "label": "Unsplash+ source image", "url": "https://unsplash.com/photos/a-blue-and-orange-moon-in-the-dark-sky-p4SopC_FE3E" }
+        ]
       },
       "prompts": [],
       "promptNote": "No image-specific prompt was present in the supplied transcript excerpt."

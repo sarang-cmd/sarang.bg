@@ -26,7 +26,7 @@ The grid is only a quick preview. **Open the [GitHub Pages gallery](https://sara
 - Click a card’s **Compare** button or open its details to flip between the original and altered version.
 - Every detail panel contains the available image-editing prompts, source credits, direct GitHub image URLs, and a download link.
 - Select any number of images to copy only their links, download a source ZIP, or convert them locally to PNG, JPEG, or WebP and download a separate ZIP.
-- The gallery also has a searchable index, keyboard navigation, smooth scrolling, and copyable URL lists.
+- The gallery also has a searchable index, keyboard navigation, smooth scrolling, a custom draggable scrollbar, and copyable URL lists.
 - The [dedicated Credits page](https://sarang-cmd.github.io/sarang.bg/#credits) lists every source and rights note.
 
 ## Use them as your background
@@ -48,7 +48,7 @@ The gallery has **Copy all** buttons and downloadable copies of both lists. The 
 
 The supplied prompt excerpt covers **8 of the 20 images**. No prompt is invented for the other images. Seven supplied “altered” files are byte-for-byte identical to their originals and are labelled **Unmodified copy** rather than being presented as edited files. Neither cloned repository contained the full chat transcript or the unused chat-only images, so only the 20 supplied image pairs are included.
 
-Source research verified **17 source pages**. The three Unsplash+ entries whose public photo page or contributor still needs confirmation are explicitly marked in `CREDITS.md` and in the gallery; their direct image-file links are retained.
+Source research verified **all 20 source pages**. Credits and license notes are linked in `CREDITS.md` and in the gallery.
 
 ## Repository layout
 
@@ -96,6 +96,19 @@ npm run preview
 2. Save the original as `originals/<id>.<ext>` and the altered version as `altered/<id>.<ext>`. Supported extensions are `jpg`, `jpeg`, `png`, `webp`, and `avif`.
 3. Add the source credit and any known prompts to the same entry. Leave unknown prompts empty rather than guessing.
 4. Run `npm run sync`, then check the gallery with `npm run dev`.
+
+## Admin dashboard
+
+The admin app lives at **https://sarang-cmd.github.io/sarang.bg/admin/** and uses Neon Auth and the Neon Data API. It includes image editing, uploads, prompt and credit editing, publishing controls, settings, backups, activity history, and owner-only admin user management.
+
+Setup is documented in [`admin/README.md`](admin/README.md). The short version is:
+
+1. Create a Neon project and enable the Data API with `neon_auth`.
+2. Add `https://sarang-cmd.github.io` to the trusted auth domains.
+3. Create the owner account and assign it the Neon `admin` role.
+4. Run `DATABASE_URL=... ADMIN_AUTH_USER_ID=... npm run setup:neon` to create the schema and import the current images.
+
+The database connection string and admin password are never committed. `.env.example` contains only optional public endpoint overrides. The public gallery reads published images from Neon and falls back to the static manifest if the API is unavailable.
 
 ## Publish the site
 
