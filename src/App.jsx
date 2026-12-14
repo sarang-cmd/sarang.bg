@@ -10,15 +10,15 @@ import LoginPage from './LoginPage.jsx';
 import { asset, creditLine, imageAlt, useCopy, useHashId, useSmoothScroll } from './util.js';
 import generalPrompt from '../prompts/general-wallpaper-prompt.md?raw';
 import basicPrompt from '../prompts/basic-outpaint-prompt.md?raw';
+import { fetchPublishedImages, fetchSiteSettings } from './publicNeon.js';
 
-const { images, repoUrl } = data;
-const categories = ['All', ...new Set(images.map((image) => image.category))];
+const { images: staticImages, repoUrl } = data;
 
 function CopyButton({ text, id, copied, copy, label = 'Copy', className = 'button button-small' }) {
   return <button type="button" className={className} onClick={() => copy(text, id)}><Icon name={copied === id ? 'check' : 'copy'} size={15} />{copied === id ? 'Copied' : label}</button>;
 }
 
-function Hero({ image, onOpen }) {
+function Hero({ image, onOpen, siteSettings }) {
   const [side, setSide] = useState('altered');
   const hasOriginal = Boolean(image.original);
   const current = side === 'original' && hasOriginal ? 'original' : 'altered';
@@ -30,7 +30,7 @@ function Hero({ image, onOpen }) {
       <div className="hero-copy">
         <p className="eyebrow"><span className="eyebrow-dot" /> The wallpaper archive / 001</p>
         <h1 id="hero-title">Room for<br /><em>the cosmos.</em></h1>
-        <p className="hero-lede">A collection of space photographs and digital artworks, given a little more sky. Explore the original frames and their expanded widescreen counterparts.</p>
+        <p className="hero-lede">{siteSettings.description || 'A collection of space photographs and digital artworks, given a little more sky. Explore the original frames and their expanded widescreen counterparts.'}</p>
         <div className="hero-actions"><a className="button button-primary" href="#gallery">Explore the collection <Icon name="arrowDown" size={16} /></a><a className="button button-text" href="#prompt">Make your own <Icon name="arrowUpRight" size={16} /></a></div>
         <div className="hero-stats" aria-label="Collection statistics"><div><strong>{images.length}</strong><span>images</span></div><div><strong>{images.filter((item) => !item.identical).length}</strong><span>expanded</span></div><div><strong>{images.filter((item) => item.original).length}</strong><span>originals included</span></div></div>
       </div>
@@ -73,6 +73,8 @@ function UrlList({ title, description, text, file, id, copied, copy }) {
 
 export default function App() {
   useSmoothScroll();
+  const [images, setImages] = useState(staticImages);
+  const [siteSettings, setSiteSettings] = useState({});
   const [mode, setMode] = useState('altered');
   const [category, setCategory] = useState('All');
   const [query, setQuery] = useState('');
@@ -80,6 +82,21 @@ export default function App() {
   const [hashId, openHash, closeHash] = useHashId();
   const [variant, setVariant] = useState('altered');
   const [copied, copy] = useCopy();
+  const categoryOptions = useMemo(() => ['All', ...new Set(images.map((image) => image.category))], [images]);
+  useEffect(() => {
+    let active = true;
+    Promise.all([fetchPublishedImages(), fetchSiteSettings()]).then(([remoteImages, remoteSettings]) => {
+      if (!active) return;
+      if (remoteImages.length) setImages(remoteImages);
+      if (remoteSettings) setSiteSettings(remoteSettings);
+    }).catch(() => {});
+    return () => { active = false; };
+  }, []);
+  useEffect(() => {
+    if (siteSettings.defaultMode) setMode(siteSettings.defaultMode);
+    document.documentElement.dataset.theme = siteSettings.theme || 'dark';
+    document.title = `${siteSettings.title || 'sarang.bg'} - room for the cosmos`;
+  }, [siteSettings]);
 
   const list = useMemo(() => {
     const needle = query.trim().toLowerCase();
@@ -89,8 +106,8 @@ export default function App() {
       if (!needle) return true;
       return [image.title, image.shortTitle, image.subject, image.category, image.credit.author, image.credit.org].filter(Boolean).join(' ').toLowerCase().includes(needle);
     });
-  }, [mode, category, query]);
-  const selectedImages = useMemo(() => images.filter((image) => selectedIds.has(image.id)), [selectedIds]);
+  }, [images, mode, category, query]);
+  const selectedImages = useMemo(() => images.filter((image) => selectedIds.has(image.id)), [images, selectedIds]);
   const isCredits = hashId === 'credits';
   const isLogin = hashId === 'login';
   const openIndex = images.findIndex((image) => image.id === hashId);
@@ -110,16 +127,16 @@ export default function App() {
 
   return (
     <>
-      <nav className="site-nav" aria-label="Main navigation"><a className="brand" href="#top" aria-label="sarang.bg home"><span className="brand-mark" />sarang<span className="brand-dot">.</span>bg</a><div className="nav-links"><a href="#gallery">Gallery</a><a href="#links">URL lists</a><a href="#prompt">Prompt</a><a href="#credits">Credits</a><a href="#login">Login</a></div><a className="nav-repo" href={repoUrl} target="_blank" rel="noreferrer">GitHub <Icon name="arrowUpRight" size={15} /></a></nav>
+      <nav className="site-nav" aria-label="Main navigation"><a className="brand" href="#top" aria-label="sarang.bg home"><span className="brand-mark" />{siteSettings.title || 'sarang.bg'}</a><div className="nav-links"><a href="#gallery">Gallery</a><a href="#links">URL lists</a><a href="#prompt">Prompt</a><a href="#credits">Credits</a><a href="#login">Login</a></div><a className="nav-repo" href={repoUrl} target="_blank" rel="noreferrer">GitHub <Icon name="arrowUpRight" size={15} /></a></nav>
       <CustomScrollbar />
       <div id="top" />
       {!isCredits && !isLogin && <>
-        <Hero image={images[0]} onOpen={openHash} />
+        <Hero image={images.find((image) => image.id === siteSettings.heroImage) || images[0]} onOpen={openHash} siteSettings={siteSettings} />
         <main>
           <section className="gallery section" id="gallery" aria-labelledby="gallery-title">
             <div className="section-heading"><div><p className="eyebrow">01 / The collection</p><h2 id="gallery-title">Find your next<br /><em>background.</em></h2></div><p className="section-note">Click any frame for the full picture.<br />Every source and prompt lives in the details.</p></div>
             <div className="filter-bar"><div className="segmented" role="group" aria-label="Choose image version"><button type="button" aria-pressed={mode === 'altered'} onClick={() => setMode('altered')}>Altered only</button><button type="button" aria-pressed={mode === 'original'} onClick={() => setMode('original')}>Originals only</button><button type="button" aria-pressed={mode === 'all'} onClick={() => setMode('all')}>All images</button></div><label className="search-box"><Icon name="search" size={17} /><span className="sr-only">Search images</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search the archive" type="search" />{query && <button type="button" className="search-clear" onClick={() => setQuery('')} aria-label="Clear search"><Icon name="close" size={14} /></button>}</label></div>
-            <div className="filter-subbar"><div className="category-filters" role="group" aria-label="Filter by category">{categories.map((item) => <button type="button" key={item} className={category === item ? 'is-active' : ''} onClick={() => setCategory(item)}>{item}</button>)}</div><span className="result-count mono">{list.length} / {images.length} frames</span></div>
+            <div className="filter-subbar"><div className="category-filters" role="group" aria-label="Filter by category">{categoryOptions.map((item) => <button type="button" key={item} className={category === item ? 'is-active' : ''} onClick={() => setCategory(item)}>{item}</button>)}</div><span className="result-count mono">{list.length} / {images.length} frames</span></div>
             <SelectionPanel selectedImages={selectedImages} visibleImages={list} onSelectVisible={selectVisible} onClear={clearSelection} />
             {list.length ? <ul className="gallery-grid">{list.map((image) => <Tile key={image.id} image={image} mode={mode} index={images.indexOf(image)} onOpen={openHash} selected={selectedIds.has(image.id)} onToggleSelect={toggleSelected} />)}</ul> : <div className="empty-results"><Icon name="search" size={28} /><h3>No frames found</h3><p>Try a different search or category.</p><button type="button" className="button button-small button-outline" onClick={() => { setQuery(''); setCategory('All'); }}>Reset filters</button></div>}
           </section>
@@ -129,7 +146,7 @@ export default function App() {
       </>}
       {isCredits && <CreditsPage images={images} repoUrl={repoUrl} />}
       {isLogin && <LoginPage />}
-      <footer className="site-footer"><div><a className="brand" href="#top"><span className="brand-mark" />sarang<span className="brand-dot">.</span>bg</a><p>Original images retain their source rights. Altered versions were made in an image editor. NASA does not endorse this project.</p></div><div className="footer-links"><a href="#credits">Credits <Icon name="arrowUpRight" size={14} /></a><a href={repoUrl} target="_blank" rel="noreferrer">Repository <Icon name="arrowUpRight" size={14} /></a></div></footer>
+      <footer className="site-footer"><div><a className="brand" href="#top"><span className="brand-mark" />{siteSettings.title || 'sarang.bg'}</a><p>Original images retain their source rights. Altered versions were made in an image editor. NASA does not endorse this project.</p></div><div className="footer-links"><a href="#credits">Credits <Icon name="arrowUpRight" size={14} /></a><a href={repoUrl} target="_blank" rel="noreferrer">Repository <Icon name="arrowUpRight" size={14} /></a></div></footer>
       {open && <Lightbox image={open} index={openIndex} total={images.length} variant={variant} setVariant={setVariant} onClose={closeHash} onPrev={() => step(-1)} onNext={() => step(1)} onGeneral={goGeneral} />}
     </>
   );

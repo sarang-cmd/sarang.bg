@@ -17,6 +17,23 @@
   color-scheme: dark;
 }
 
+html[data-theme='light'] {
+  --bg: #f4f1eb;
+  --bg-soft: #fffaf3;
+  --panel: #fffdf8;
+  --panel-raised: #e9e2d8;
+  --ink: #17202a;
+  --muted: #53606a;
+  --faint: #7d756b;
+  --line: #c9c0b4;
+  --accent: #a45116;
+  --accent-soft: #8b3d0c;
+  --blue: #1b5d85;
+  --good: #227044;
+  --warning: #8b4e0c;
+  color-scheme: light;
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {

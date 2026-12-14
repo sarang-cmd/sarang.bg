@@ -97,11 +97,18 @@ npm run preview
 3. Add the source credit and any known prompts to the same entry. Leave unknown prompts empty rather than guessing.
 4. Run `npm run sync`, then check the gallery with `npm run dev`.
 
-## Local sign-in
+## Admin dashboard
 
-The `#login` page is a local-only sign-in gate. Copy `.env.example` to `.env.local`, enter your own credentials, and run the site locally. `.env.local` is ignored by Git, and the sign-in flag is kept only in the current tab’s session storage.
+The admin app lives at **https://sarang-cmd.github.io/sarang.bg/admin/** and uses Neon Auth and the Neon Data API. It includes image editing, uploads, prompt and credit editing, publishing controls, settings, backups, activity history, and owner-only admin user management.
 
-Do not deploy real credentials to GitHub Pages or any public host. Vite environment values are included in the built JavaScript, so this is not server-side authentication. The public build intentionally leaves sign-in unconfigured.
+Setup is documented in [`admin/README.md`](admin/README.md). The short version is:
+
+1. Create a Neon project and enable the Data API with `neon_auth`.
+2. Add `https://sarang-cmd.github.io` to the trusted auth domains.
+3. Create the owner account and assign it the Neon `admin` role.
+4. Run `DATABASE_URL=... ADMIN_AUTH_USER_ID=... npm run setup:neon` to create the schema and import the current images.
+
+The database connection string and admin password are never committed. `.env.example` contains only optional public endpoint overrides. The public gallery reads published images from Neon and falls back to the static manifest if the API is unavailable.
 
 ## Publish the site
 
