@@ -18,7 +18,7 @@ function CopyButton({ text, id, copied, copy, label = 'Copy', className = 'butto
   return <button type="button" className={className} onClick={() => copy(text, id)}><Icon name={copied === id ? 'check' : 'copy'} size={15} />{copied === id ? 'Copied' : label}</button>;
 }
 
-function Hero({ image, onOpen, siteSettings }) {
+function Hero({ image, images, onOpen, siteSettings }) {
   const [side, setSide] = useState('altered');
   const hasOriginal = Boolean(image.original);
   const current = side === 'original' && hasOriginal ? 'original' : 'altered';
@@ -131,7 +131,7 @@ export default function App() {
       <CustomScrollbar />
       <div id="top" />
       {!isCredits && !isLogin && <>
-        <Hero image={images.find((image) => image.id === siteSettings.heroImage) || images[0]} onOpen={openHash} siteSettings={siteSettings} />
+        <Hero image={images.find((image) => image.id === siteSettings.heroImage) || images[0]} images={images} onOpen={openHash} siteSettings={siteSettings} />
         <main>
           <section className="gallery section" id="gallery" aria-labelledby="gallery-title">
             <div className="section-heading"><div><p className="eyebrow">01 / The collection</p><h2 id="gallery-title">Find your next<br /><em>background.</em></h2></div><p className="section-note">Click any frame for the full picture.<br />Every source and prompt lives in the details.</p></div>
